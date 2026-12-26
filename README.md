@@ -1,8 +1,8 @@
 # CISA Study Guide: ISACA Certified Information Systems Auditor (CISA)
 
-A free, open study guide for the **ISACA Certified Information Systems Auditor (CISA)** exam. It covers every domain and topic in the official exam guide as a checklist, lists the facts worth memorizing, and links each topic to a full free lesson.
+A free, open study guide for the **ISACA Certified Information Systems Auditor (CISA)** exam. It covers every domain and topic in the official exam guide as a checklist, lists the facts worth memorizing, and links each topic to a full lesson.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -29,7 +29,6 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | Passing score | 450 / 800 |
 | Format | Multiple choice |
 | Exam fee | $760 |
-| Valid for |  |
 
 Exam details change. Always confirm them in the official [ISACA CISA Exam Content Outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline) from ISACA.
 
@@ -47,11 +46,11 @@ That is 5 domains and 13 topics. Spend your time in proportion to the weights: t
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Information Systems Auditing Process
 
-**Weight: 18%.** Planning and executing IS audits: audit standards and ethics, audit types, risk-based planning, control types, audit project management, testing and sampling, evidence, data analytics, reporting and quality assurance of the audit function. Official weighting 18%.
+**Weight: 18%.** Planning and executing IS audits: audit standards and ethics, audit types, risk-based planning, control types, audit project management, testing and sampling, evidence, data analytics, reporting and quality assurance of the audit function.
 
 - [ ] **Audit planning**
   <br>IS Audit Standards, Guidelines, and Codes of Ethics; Types of Audits, Assessments, and Reviews; Risk-Based Audit Planning; Types of Controls and Considerations.
@@ -66,7 +65,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Governance and Management of IT
 
-**Weight: 18%.** Evaluating IT governance and management: laws and standards, governance structure and IT strategy, policies, enterprise architecture, enterprise risk management, privacy and data governance, then IT resources, vendors, performance monitoring and quality management. Official weighting 18%.
+**Weight: 18%.** Evaluating IT governance and management: laws and standards, governance structure and IT strategy, policies, enterprise architecture, enterprise risk management, privacy and data governance, then IT resources, vendors, performance monitoring and quality management.
 
 - [ ] **IT governance, strategy, policies and enterprise architecture**
   <br>Laws, Regulations, and Industry Standards; Organizational Structure, IT Governance, and IT Strategy; IT Policies, Standards, Procedures and Practices; Enterprise Architecture and Considerations.
@@ -86,7 +85,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Information Systems Acquisition, Development and Implementation
 
-**Weight: 12%.** Auditing how systems are acquired, built and put into production: project governance, business cases and feasibility, development methodologies, control design, readiness and implementation testing, configuration and release, migration and data conversion, and post-implementation review. Official weighting 12%.
+**Weight: 12%.** Auditing how systems are acquired, built and put into production: project governance, business cases and feasibility, development methodologies, control design, readiness and implementation testing, configuration and release, migration and data conversion, and post-implementation review.
 
 - [ ] **Information systems acquisition and development**
   <br>Project Governance and Management; Business Case and Feasibility Analysis; System Development Methodologies; Control Identification and Design.
@@ -101,7 +100,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Information Systems Operations and Business Resilience
 
-**Weight: 26%.** Auditing IT operations — components, assets, scheduling, interfaces, shadow IT, availability, incident and change management, logs, service levels and databases — and business resilience: the BIA, resilience, backup and restoration, and continuity and disaster recovery plans. Official weighting 26%.
+**Weight: 26%.** Auditing IT operations — components, assets, scheduling, interfaces, shadow IT, availability, incident and change management, logs, service levels and databases — and business resilience: the BIA, resilience, backup and restoration, and continuity and disaster recovery plans.
 
 - [ ] **IT components, assets, scheduling, interfaces and end-user computing**
   <br>IT Components; IT Asset Management; Job Scheduling and Production Process Automation; System Interfaces; Shadow IT and End-User Computing.
@@ -121,7 +120,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 5: Protection of Information Assets
 
-**Weight: 26%.** Auditing information asset security — frameworks, physical controls, identity and access, network and endpoint security, DLP, encryption and PKI, cloud, mobile and IoT — and security event management: awareness, attack methods, testing and monitoring tools, incident response and forensics. Official weighting 26%.
+**Weight: 26%.** Auditing information asset security — frameworks, physical controls, identity and access, network and endpoint security, DLP, encryption and PKI, cloud, mobile and IoT — and security event management: awareness, attack methods, testing and monitoring tools, incident response and forensics.
 
 - [ ] **Security frameworks, physical controls, access, network security and DLP**
   <br>Information Asset Security Frameworks, Standards, and Guidelines; Physical and Environmental Controls; Identity and Access Management; Network and End-Point Security; Data Loss Prevention.
@@ -141,10 +140,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for CISA
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [CISA revision notes](https://www.savemycert.com/revision/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [CISA revision notes](https://www.savemycert.com/revision/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [CISA practice questions](https://www.savemycert.com/practice/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [CISA mock exam](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [CISA mock exam](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [CISA cheat sheet](https://www.savemycert.com/cheat-sheet/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -155,9 +154,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [ISACA CISA Exam Content Outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline): the official source (ISACA)
 - [CISA certification overview](https://www.savemycert.com/certifications/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide)
-- [CISA revision notes](https://www.savemycert.com/revision/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): every lesson, free to read
+- [CISA revision notes](https://www.savemycert.com/revision/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): every lesson, free with an account
 - [CISA practice questions](https://www.savemycert.com/practice/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): with an explanation on every option
-- [CISA mock exams](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): full-length and timed
+- [CISA mock exams](https://www.savemycert.com/mocks/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [CISA cheat sheet](https://www.savemycert.com/cheat-sheet/isaca-certified-information-systems-auditor/?utm_source=github&utm_medium=readme&utm_campaign=cisa-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
